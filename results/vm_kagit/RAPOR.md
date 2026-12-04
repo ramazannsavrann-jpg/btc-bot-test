@@ -2,12 +2,12 @@
 
 _SANAL paradır; gerçek emir verilmez. Yatırım tavsiyesi değildir. Kurallar: ön kayıt v2/v2.1 VM-A._
 
-- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 03.12 22:56
-- Bakiye: **71.80$** (-28.20%) · aynı sürede BTC al-tut -31.98% · BTC ağırlığı %98.6
-- İşlem sayısı: 1 · bekleyen emir: yok
+- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 04.12 13:13
+- Bakiye: **66.84$** (-33.16%) · aynı sürede BTC al-tut -37.03% · BTC ağırlığı %85.6
+- İşlem sayısı: 2 · bekleyen emir: yok
 - Veri: Binance (data-api.binance.vision)
 
-Son gün sonu kararı (03.12 03:00): σ %40.5, hedef %98.8, mevcut ağırlık %98.7 → bant içinde, işlem yok
+Son gün sonu kararı (04.12 03:00): σ %46.5, hedef %86.1, mevcut ağırlık %98.6 → işlem
 
 ## ENS ile karşılaştırma (aynı zaman damgaları)
 
@@ -26,17 +26,20 @@ Ortak dönem 05.11 16:20 → 12.11 13:46 (173 eşleşen kayıt, en fazla 20 dk f
 | Yön | Sinyal | Dolum mumu | Mum açılışı | 1 dk referans | Fark | Dolum (kayma dahil) | Adet | Hedef |
 |---|---|---|---|---|---|---|---|---|
 | ALIM | 06.11 03:00 | 06.11 03:00 | 76,088.01 | 76,234.60 | +0.193% | 76,272.72 | 0.001297 | %99 |
+| SATIŞ | 04.12 03:00 | 04.12 03:00 | 52,853.16 | 52,385.98 | -0.884% | 52,359.79 | 0.000165 | %86 |
 
 ## Dolum kayıtları (gerçekçi dolum, son 10)
 
 | Olay | Sinyal | Karar anı | Kayıt anı | Gecikme (dk) | 1 dk mum | Mum fiyatı | Referans | Fark % |
 |---|---|---|---|---|---|---|---|---|
 | vm_al | 06.11 03:00 | 06.11 03:31 | 06.11 07:31 | 31.9 | 06.11 03:31 | 76088.01 | 76234.6 | 0.1927 |
+| vm_sat | 04.12 03:00 | 04.12 05:13 | 04.12 13:13 | 133.7 | 04.12 05:13 | 52853.16 | 52385.98 | -0.8839 |
 
 1 dakikalık mum kapanışı gerçek işlem fiyatı değildir; bu bir simülasyondur.
 
 ## Günlük
 
+- 04.12 03:00 SATIŞ 0.000165 BTC @ 52,360$ (hedef ağırlık %86, sinyal 04.12 03:00)
 - 06.11 03:00 ALIM 0.001297 BTC @ 76,273$ (hedef ağırlık %99, sinyal 06.11 03:00)
 - 05.11 16:20 Test başladı. BTC 80,390$, sanal bakiye 100$. Geçmişte işlem yapılmaz.
 
