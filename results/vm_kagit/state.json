@@ -1,10 +1,10 @@
 {
  "title": "VM-A: Oynaklık Hedefli BTC (%40, 4s)",
- "cash": 9.645599279147936,
- "qty": 0.0011313929174898978,
+ "cash": 14.107776834150506,
+ "qty": 0.0010353399104693687,
  "pending": null,
- "last_ts": 1796572800000,
- "last_close": 46689.63,
+ "last_ts": 1796601600000,
+ "last_close": 47201.6,
  "start_price": 80390.01,
  "test_start": 1793884824576,
  "source": "Binance (data-api.binance.vision)",
@@ -32,6 +32,18 @@
    "komisyon": 0.008654253532680617,
    "hedef": 0.861094522234081,
    "agirlik_sonra": 0.86
+  },
+  {
+   "yon": "SATIŞ",
+   "sinyal_ts": 1796601600000,
+   "dolum_mum_ts": 1796601600000,
+   "mum_acilis": 46428.48,
+   "referans_fiyat": 46525.13,
+   "dolum_fiyati": 46501.867435,
+   "adet": 9.60530070205292e-05,
+   "komisyon": 0.004466644199201773,
+   "hedef": 0.7729858921153215,
+   "agirlik_sonra": 0.7735
   }
  ],
  "dolumlar": [
@@ -59,6 +71,19 @@
    "mum_fiyati": 52853.16,
    "referans_fiyat": 52385.98,
    "fark_pct": -0.8839,
+   "not": "simülasyon; 1 dk mum kapanışı gerçek işlem fiyatı değildir"
+  },
+  {
+   "olay": "vm_sat",
+   "sinyal_ts": "07.12 03:00",
+   "karar_ani_ts": "07.12 03:20",
+   "kayit_calismasi_ts": "07.12 07:20",
+   "veri_ts": "07.12 07:00",
+   "gecikme_dk": 20.9,
+   "dakika_mumu_ts": "07.12 03:20",
+   "mum_fiyati": 46428.48,
+   "referans_fiyat": 46525.13,
+   "fark_pct": 0.2082,
    "not": "simülasyon; 1 dk mum kapanışı gerçek işlem fiyatı değildir"
   }
  ],
@@ -279,13 +304,21 @@
    "hedef": 0.786,
    "agirlik": 0.8348,
    "islem": false
+  },
+  {
+   "gun_sonu_ts": 1796601600000,
+   "sigma": 0.5175,
+   "hedef": 0.773,
+   "agirlik": 0.8449,
+   "islem": true
   }
  ],
  "log": [
   "05.11 16:20 Test başladı. BTC 80,390$, sanal bakiye 100$. Geçmişte işlem yapılmaz.",
   "06.11 03:00 ALIM 0.001297 BTC @ 76,273$ (hedef ağırlık %99, sinyal 06.11 03:00)",
-  "04.12 03:00 SATIŞ 0.000165 BTC @ 52,360$ (hedef ağırlık %86, sinyal 04.12 03:00)"
+  "04.12 03:00 SATIŞ 0.000165 BTC @ 52,360$ (hedef ağırlık %86, sinyal 04.12 03:00)",
+  "07.12 03:00 SATIŞ 0.000096 BTC @ 46,502$ (hedef ağırlık %77, sinyal 07.12 03:00)"
  ],
- "last_price": 46689.63,
- "last_run": 1796598936714
+ "last_price": 47201.6,
+ "last_run": 1796617255737
 }

@@ -2,12 +2,12 @@
 
 _SANAL paradır; gerçek emir verilmez. Yatırım tavsiyesi değildir. Kurallar: ön kayıt v2/v2.1 VM-A._
 
-- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 07.12 02:15
-- Bakiye: **62.39$** (-37.61%) · aynı sürede BTC al-tut -41.92% · BTC ağırlığı %84.6
-- İşlem sayısı: 2 · bekleyen emir: yok
+- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 07.12 07:20
+- Bakiye: **62.90$** (-37.10%) · aynı sürede BTC al-tut -41.28% · BTC ağırlığı %77.6
+- İşlem sayısı: 3 · bekleyen emir: yok
 - Veri: Binance (data-api.binance.vision)
 
-Son gün sonu kararı (06.12 03:00): σ %50.9, hedef %78.6, mevcut ağırlık %83.5 → bant içinde, işlem yok
+Son gün sonu kararı (07.12 03:00): σ %51.7, hedef %77.3, mevcut ağırlık %84.5 → işlem
 
 ## ENS ile karşılaştırma (aynı zaman damgaları)
 
@@ -27,6 +27,7 @@ Ortak dönem 05.11 16:20 → 12.11 13:46 (173 eşleşen kayıt, en fazla 20 dk f
 |---|---|---|---|---|---|---|---|---|
 | ALIM | 06.11 03:00 | 06.11 03:00 | 76,088.01 | 76,234.60 | +0.193% | 76,272.72 | 0.001297 | %99 |
 | SATIŞ | 04.12 03:00 | 04.12 03:00 | 52,853.16 | 52,385.98 | -0.884% | 52,359.79 | 0.000165 | %86 |
+| SATIŞ | 07.12 03:00 | 07.12 03:00 | 46,428.48 | 46,525.13 | +0.208% | 46,501.87 | 0.000096 | %77 |
 
 ## Dolum kayıtları (gerçekçi dolum, son 10)
 
@@ -34,11 +35,13 @@ Ortak dönem 05.11 16:20 → 12.11 13:46 (173 eşleşen kayıt, en fazla 20 dk f
 |---|---|---|---|---|---|---|---|---|
 | vm_al | 06.11 03:00 | 06.11 03:31 | 06.11 07:31 | 31.9 | 06.11 03:31 | 76088.01 | 76234.6 | 0.1927 |
 | vm_sat | 04.12 03:00 | 04.12 05:13 | 04.12 13:13 | 133.7 | 04.12 05:13 | 52853.16 | 52385.98 | -0.8839 |
+| vm_sat | 07.12 03:00 | 07.12 03:20 | 07.12 07:20 | 20.9 | 07.12 03:20 | 46428.48 | 46525.13 | 0.2082 |
 
 1 dakikalık mum kapanışı gerçek işlem fiyatı değildir; bu bir simülasyondur.
 
 ## Günlük
 
+- 07.12 03:00 SATIŞ 0.000096 BTC @ 46,502$ (hedef ağırlık %77, sinyal 07.12 03:00)
 - 04.12 03:00 SATIŞ 0.000165 BTC @ 52,360$ (hedef ağırlık %86, sinyal 04.12 03:00)
 - 06.11 03:00 ALIM 0.001297 BTC @ 76,273$ (hedef ağırlık %99, sinyal 06.11 03:00)
 - 05.11 16:20 Test başladı. BTC 80,390$, sanal bakiye 100$. Geçmişte işlem yapılmaz.
