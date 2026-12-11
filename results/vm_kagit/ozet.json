@@ -1,18 +1,18 @@
 {
- "olusturma": "10.12 23:06",
+ "olusturma": "11.12 13:08",
  "VM-A": {
-  "bakiye_piyasa": 63.2815,
-  "bakiye_tasfiye": 63.2078,
-  "toplam_getiri_pct": -36.718,
-  "btc_ayni_surede_pct": -40.919,
-  "acik_pozisyon": "0.001035 BTC (≈49.17$)",
-  "nakit_orani_pct": 22.29,
-  "son_karar": "10.12 03:00 (hedef %74.7, bant içinde, işlem yok)",
-  "son_islenen_mum_kapanisi": "10.12 23:00",
+  "bakiye_piyasa": 62.0489,
+  "bakiye_tasfiye": 61.977,
+  "toplam_getiri_pct": -37.951,
+  "btc_ayni_surede_pct": -42.4,
+  "acik_pozisyon": "0.001035 BTC (≈47.94$)",
+  "nakit_orani_pct": 22.74,
+  "son_karar": "11.12 03:00 (hedef %74.0, bant içinde, işlem yok)",
+  "son_islenen_mum_kapanisi": "11.12 11:00",
   "son_dolum": "SATIŞ 0.000096 BTC @ 46,501.87$ (dolum mumu 07.12 03:00, 1 dk referans 46,525.13$, mum açılışına göre +0.208%)",
   "bekleyen": "yok",
   "baslangic": "05.11 16:20",
-  "son_calisma": "10.12 23:06"
+  "son_calisma": "11.12 13:08"
  },
  "ENS": {
   "bakiye_piyasa": 100.0,
