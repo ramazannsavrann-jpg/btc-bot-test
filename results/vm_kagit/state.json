@@ -3,8 +3,8 @@
  "cash": 17.1414277844464,
  "qty": 0.0009683535905504418,
  "pending": null,
- "last_ts": 1797638400000,
- "last_close": 46934.93,
+ "last_ts": 1797667200000,
+ "last_close": 47230.51,
  "start_price": 80390.01,
  "test_start": 1793884824576,
  "source": "Binance (data-api.binance.vision)",
@@ -429,6 +429,6 @@
   "07.12 03:00 SATIŞ 0.000096 BTC @ 46,502$ (hedef ağırlık %77, sinyal 07.12 03:00)",
   "18.12 03:00 SATIŞ 0.000067 BTC @ 45,333$ (hedef ağırlık %72, sinyal 18.12 03:00)"
  ],
- "last_price": 46934.93,
- "last_run": 1797666407349
+ "last_price": 47230.51,
+ "last_run": 1797687517634
 }
