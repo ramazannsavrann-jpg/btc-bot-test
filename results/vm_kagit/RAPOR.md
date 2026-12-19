@@ -2,12 +2,12 @@
 
 _SANAL paradır; gerçek emir verilmez. Yatırım tavsiyesi değildir. Kurallar: ön kayıt v2/v2.1 VM-A._
 
-- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 19.12 02:10
-- Bakiye: **61.41$** (-38.59%) · aynı sürede BTC al-tut -43.05% · BTC ağırlığı %72.1
+- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 19.12 05:03
+- Bakiye: **61.37$** (-38.63%) · aynı sürede BTC al-tut -43.10% · BTC ağırlığı %72.1
 - İşlem sayısı: 4 · bekleyen emir: yok
 - Veri: Binance (data-api.binance.vision)
 
-Son gün sonu kararı (18.12 03:00): σ %55.8, hedef %71.7, mevcut ağırlık %76.7 → işlem
+Son gün sonu kararı (19.12 03:00): σ %56.0, hedef %71.5, mevcut ağırlık %72.1 → bant içinde, işlem yok
 
 ## ENS ile karşılaştırma (aynı zaman damgaları)
 
