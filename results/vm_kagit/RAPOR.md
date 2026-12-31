@@ -2,9 +2,9 @@
 
 _SANAL paradır; gerçek emir verilmez. Yatırım tavsiyesi değildir. Kurallar: ön kayıt v2/v2.1 VM-A._
 
-- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 31.12 06:09
-- Bakiye: **65.49$** (-34.51%) · aynı sürede BTC al-tut -37.80% · BTC ağırlığı %73.9
-- İşlem sayısı: 4 · bekleyen emir: hedef %68 (sinyal 31.12 03:00)
+- Başlangıç: 05.11 16:20, BTC 80,390$ · son çalıştırma 31.12 13:40
+- Bakiye: **66.68$** (-33.32%) · aynı sürede BTC al-tut -36.23% · BTC ağırlığı %68.6
+- İşlem sayısı: 5 · bekleyen emir: yok
 - Veri: Binance (data-api.binance.vision)
 
 Son gün sonu kararı (31.12 03:00): σ %58.8, hedef %68.1, mevcut ağırlık %73.9 → işlem
@@ -29,6 +29,7 @@ Ortak dönem 05.11 16:20 → 12.11 13:46 (173 eşleşen kayıt, en fazla 20 dk f
 | SATIŞ | 04.12 03:00 | 04.12 03:00 | 52,853.16 | 52,385.98 | -0.884% | 52,359.79 | 0.000165 | %86 |
 | SATIŞ | 07.12 03:00 | 07.12 03:00 | 46,428.48 | 46,525.13 | +0.208% | 46,501.87 | 0.000096 | %77 |
 | SATIŞ | 18.12 03:00 | 18.12 03:00 | 44,843.36 | 45,355.63 | +1.142% | 45,332.95 | 0.000067 | %72 |
+| SATIŞ | 31.12 03:00 | 31.12 03:00 | 49,999.99 | 50,895.38 | +1.791% | 50,869.93 | 0.000075 | %68 |
 
 ## Dolum kayıtları (gerçekçi dolum, son 10)
 
@@ -38,11 +39,13 @@ Ortak dönem 05.11 16:20 → 12.11 13:46 (173 eşleşen kayıt, en fazla 20 dk f
 | vm_sat | 04.12 03:00 | 04.12 05:13 | 04.12 13:13 | 133.7 | 04.12 05:13 | 52853.16 | 52385.98 | -0.8839 |
 | vm_sat | 07.12 03:00 | 07.12 03:20 | 07.12 07:20 | 20.9 | 07.12 03:20 | 46428.48 | 46525.13 | 0.2082 |
 | vm_sat | 18.12 03:00 | 18.12 03:29 | 18.12 11:29 | 29.0 | 18.12 03:29 | 44843.36 | 45355.63 | 1.1424 |
+| vm_sat | 31.12 03:00 | 31.12 05:40 | 31.12 13:40 | 160.2 | 31.12 05:40 | 49999.99 | 50895.38 | 1.7908 |
 
 1 dakikalık mum kapanışı gerçek işlem fiyatı değildir; bu bir simülasyondur.
 
 ## Günlük
 
+- 31.12 03:00 SATIŞ 0.000075 BTC @ 50,870$ (hedef ağırlık %68, sinyal 31.12 03:00)
 - 18.12 03:00 SATIŞ 0.000067 BTC @ 45,333$ (hedef ağırlık %72, sinyal 18.12 03:00)
 - 07.12 03:00 SATIŞ 0.000096 BTC @ 46,502$ (hedef ağırlık %77, sinyal 07.12 03:00)
 - 04.12 03:00 SATIŞ 0.000165 BTC @ 52,360$ (hedef ağırlık %86, sinyal 04.12 03:00)

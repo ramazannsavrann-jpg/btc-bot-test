@@ -1,13 +1,10 @@
 {
  "title": "VM-A: Oynaklık Hedefli BTC (%40, 4s)",
- "cash": 17.1414277844464,
- "qty": 0.0009683535905504418,
- "pending": {
-  "hedef": 0.680616099314567,
-  "sinyal_ts": 1798675200000
- },
- "last_ts": 1798660800000,
- "last_close": 49999.98,
+ "cash": 20.93282658571988,
+ "qty": 0.0008937477512475519,
+ "pending": null,
+ "last_ts": 1798689600000,
+ "last_close": 51264.68,
  "start_price": 80390.01,
  "test_start": 1793884824576,
  "source": "Binance (data-api.binance.vision)",
@@ -59,6 +56,18 @@
    "komisyon": 0.003036687637933826,
    "hedef": 0.7167633688544055,
    "agirlik_sonra": 0.7193
+  },
+  {
+   "yon": "SATIŞ",
+   "sinyal_ts": 1798675200000,
+   "dolum_mum_ts": 1798675200000,
+   "mum_acilis": 49999.99,
+   "referans_fiyat": 50895.38,
+   "dolum_fiyati": 50869.932310000004,
+   "adet": 7.460583930288997e-05,
+   "komisyon": 0.0037951939952687508,
+   "hedef": 0.680616099314567,
+   "agirlik_sonra": 0.6848
   }
  ],
  "dolumlar": [
@@ -112,6 +121,19 @@
    "mum_fiyati": 44843.36,
    "referans_fiyat": 45355.63,
    "fark_pct": 1.1424,
+   "not": "simülasyon; 1 dk mum kapanışı gerçek işlem fiyatı değildir"
+  },
+  {
+   "olay": "vm_sat",
+   "sinyal_ts": "31.12 03:00",
+   "karar_ani_ts": "31.12 05:40",
+   "kayit_calismasi_ts": "31.12 13:40",
+   "veri_ts": "31.12 11:00",
+   "gecikme_dk": 160.2,
+   "dakika_mumu_ts": "31.12 05:40",
+   "mum_fiyati": 49999.99,
+   "referans_fiyat": 50895.38,
+   "fark_pct": 1.7908,
    "not": "simülasyon; 1 dk mum kapanışı gerçek işlem fiyatı değildir"
   }
  ],
@@ -514,8 +536,9 @@
   "06.11 03:00 ALIM 0.001297 BTC @ 76,273$ (hedef ağırlık %99, sinyal 06.11 03:00)",
   "04.12 03:00 SATIŞ 0.000165 BTC @ 52,360$ (hedef ağırlık %86, sinyal 04.12 03:00)",
   "07.12 03:00 SATIŞ 0.000096 BTC @ 46,502$ (hedef ağırlık %77, sinyal 07.12 03:00)",
-  "18.12 03:00 SATIŞ 0.000067 BTC @ 45,333$ (hedef ağırlık %72, sinyal 18.12 03:00)"
+  "18.12 03:00 SATIŞ 0.000067 BTC @ 45,333$ (hedef ağırlık %72, sinyal 18.12 03:00)",
+  "31.12 03:00 SATIŞ 0.000075 BTC @ 50,870$ (hedef ağırlık %68, sinyal 31.12 03:00)"
  ],
- "last_price": 49999.98,
- "last_run": 1798686558117
+ "last_price": 51264.68,
+ "last_run": 1798713609619
 }
