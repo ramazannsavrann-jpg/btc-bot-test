@@ -3,8 +3,8 @@
  "cash": 20.93282658571988,
  "qty": 0.0008937477512475519,
  "pending": null,
- "last_ts": 1798732800000,
- "last_close": 49342.73,
+ "last_ts": 1798747200000,
+ "last_close": 49382.95,
  "start_price": 80390.01,
  "test_start": 1793884824576,
  "source": "Binance (data-api.binance.vision)",
@@ -529,6 +529,13 @@
    "hedef": 0.6806,
    "agirlik": 0.7385,
    "islem": true
+  },
+  {
+   "gun_sonu_ts": 1798761600000,
+   "sigma": 0.5908,
+   "hedef": 0.677,
+   "agirlik": 0.6783,
+   "islem": false
   }
  ],
  "log": [
@@ -539,6 +546,6 @@
   "18.12 03:00 SATIŞ 0.000067 BTC @ 45,333$ (hedef ağırlık %72, sinyal 18.12 03:00)",
   "31.12 03:00 SATIŞ 0.000075 BTC @ 50,870$ (hedef ağırlık %68, sinyal 31.12 03:00)"
  ],
- "last_price": 49342.73,
- "last_run": 1798759765705
+ "last_price": 49382.95,
+ "last_run": 1798775946266
 }
